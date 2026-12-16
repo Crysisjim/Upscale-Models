@@ -48,6 +48,8 @@ Difference with the original weights, on four 1080p Overlord frames (levels out 
 
 ## Comparisons
 
+Full-size pairs: [slow.pics](https://slow.pics/c/0aUwuO87).
+
 Crops are in [comparisons](comparisons). The full-size 4K pairs are in `2x_Overlord_Deband_S9_WSR_compact_comparisons.zip`, in the [release](https://github.com/Crysisjim/Upscale-Models/releases/tag/2x_Overlord_Deband_S9_WSR_compact). 8-bit PNG, dithered from the float output.
 
 ![Crop](comparisons/crop_01_overlord_58.png)
@@ -79,6 +81,7 @@ Overlord frames are 7 to 23 % of the fine-tune pairs (stages 4 to 7).
 
 ## Limits
 
+- Lines can look slightly thicker and darker. A light aWarpSharp (depth 8) compensates.
 - Very faint textures can be softened.
 - Very wide steps are reduced, not always removed.
 - Single-image model: lines can shimmer slightly on static shots.
