@@ -80,9 +80,8 @@ VapourSynth chain, for a 1080p result:
 3. back to 1080p in 16-bit (Spline36)
 4. light anti-aliasing
 5. `vs_temporalfix.classic(strength=300, tr=3)`: less line shimmer
-6. `AWarpSharp2(depth=8, blur=1, thresh=0.55, type=0)`
-7. `neo_f3kdb.Deband(range=20, y=64, cb=40, cr=40)`
-8. grain: `neo_f3kdb.Deband(y=0, cb=0, cr=0, grainy=28, grainc=8)`, then 10-bit
+6. `neo_f3kdb.Deband(range=20, y=64, cb=40, cr=40)`
+7. grain: `neo_f3kdb.Deband(y=0, cb=0, cr=0, grainy=28, grainc=8)`, then 10-bit
 
 The test encode used x265 `slow`, CRF 15.8, 10-bit: 3.9 Mb/s for 1080p.
 
