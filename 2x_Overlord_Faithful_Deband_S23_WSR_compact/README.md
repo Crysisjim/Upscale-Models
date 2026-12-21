@@ -90,6 +90,8 @@ Without this chain, still keep the output in 10-bit or more, and add a light gra
 
 ## Comparisons
 
+Full-size interactive comparison, 9 scenes (source, S9, S23): [slow.pics](https://slow.pics/c/ZeTrtWD4).
+
 Crops and sheets are in [comparisons](comparisons). The full-size 4K images (source, S9, S23) are in `2x_Overlord_Faithful_Deband_S23_WSR_compact_comparisons.zip`, in the [release](https://github.com/Crysisjim/Upscale-Models/releases/tag/2x_Overlord_Faithful_Deband_S23_WSR_compact). 8-bit PNG, dithered from the float output.
 
 ![Crop](comparisons/crop_02_overlord_69.png)
