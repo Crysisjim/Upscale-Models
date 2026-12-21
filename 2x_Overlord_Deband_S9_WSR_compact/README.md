@@ -81,7 +81,7 @@ Overlord frames are 7 to 23 % of the fine-tune pairs (stages 4 to 7).
 
 ## Limits
 
-- Lines can look slightly thicker and darker. A light aWarpSharp (depth 8) compensates.
+- Lines can look slightly thicker and darker. In VapourSynth, a light `AWarpSharp2(depth=8, blur=3, thresh=140, type=0)` makes them thinner.
 - Very faint textures can be softened.
 - Very wide steps are reduced, not always removed.
 - Single-image model: lines can shimmer slightly on static shots.
